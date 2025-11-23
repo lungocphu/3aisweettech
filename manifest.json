@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "SweetTech R&D Mate",
+  "version": "1.0",
+  "description": "AI-powered assistant for Confectionery R&D professionals. Set your Gemini API Key in the extension options.",
+  "permissions": ["storage"],
+  "options_page": "options.html",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open SweetTech R&D Mate"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' https://aistudiocdn.com https://cdn.tailwindcss.com https://cdnjs.cloudflare.com; object-src 'self'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com;"
+  }
+}
